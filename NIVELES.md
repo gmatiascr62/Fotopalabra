@@ -71,6 +71,7 @@ Desbloquear todos los niveles**. Al apagarlo, el progreso real sigue intacto.
 | ~~nivel_030.jpg~~ ✔ | Ya cargada: alguien comiéndose las letras T y A → COMETA (come + TA) |
 | ~~nivel_031.jpg~~ ✔ | Ya cargada: una O gigante junto a una chiquita → GRANO (gran + O) |
 | ~~nivel_032.jpg~~ ✔ | Ya cargada: las letras ERO saliendo de una casa → SALERO (sale + ERO) |
+| ~~nivel_033.jpg~~ ✔ | Ya cargada: las letras NO rogando de rodillas → NORUEGA (NO + ruega) |
 
 > **Estilo de las ilustraciones:** seguí la guía oficial [`docs/ESTILO_VISUAL.md`](docs/ESTILO_VISUAL.md),
 > que tiene el prompt maestro, la imagen de referencia para adjuntar en ChatGPT y la plantilla
