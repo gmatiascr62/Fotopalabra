@@ -20,8 +20,8 @@ Carpeta: `app/src/main/assets/niveles/`
 | 3 imágenes | `nivel_018_a.png`, `nivel_018_b.png`, `nivel_018_c.png` |
 
 - Formatos: `.png`, `.jpg`, `.jpeg` o `.webp` (webp ocupa menos). Conviene que cada imagen pese menos de 300 KB: si ChatGPT entrega un PNG de varios MB, reducilo o guardalo como JPG.
-- Tamaño recomendado: **cuadrada, 768×768 o 1024×1024 px**. La app las reduce al tamaño de la pantalla para ahorrar memoria.
-- Si el nivel tiene **una sola imagen**, también puede ser apaisada o vertical (ej. 1408×768): se muestra con su proporción real. Cuando hay varias imágenes se recomienda que sean cuadradas.
+- Tamaño estándar: **cuadrada, 512×512 px** (se pide a la IA en 1024×1024 y se reduce). Así todas se ven del mismo tamaño. Detalles en [`docs/ESTILO_VISUAL.md`](docs/ESTILO_VISUAL.md#tamaño-de-las-imágenes).
+- La app también acepta imágenes apaisadas o verticales en niveles de una sola imagen, pero para mantener la uniformidad se recomienda usar siempre cuadradas.
 - Sin espacios ni tildes en el nombre del archivo.
 - La nomenclatura `nivel_XXX` es una convención: lo que manda es el nombre escrito en `niveles.json`.
 
