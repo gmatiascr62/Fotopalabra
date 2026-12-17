@@ -408,6 +408,17 @@
           "descripcion": "Las letras ERO saliendo corriendo de una casa"
         }
       ]
+    },
+    {
+      "id": 33,
+      "respuesta": "Noruega",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_033.jpg",
+          "descripcion": "Las letras NO rogando de rodillas a un hombre"
+        }
+      ]
     }
   ]
 }
