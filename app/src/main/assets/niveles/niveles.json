@@ -397,6 +397,17 @@
           "descripcion": "Una letra O gigante al lado de una o chiquita"
         }
       ]
+    },
+    {
+      "id": 32,
+      "respuesta": "Salero",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_032.jpg",
+          "descripcion": "Las letras ERO saliendo corriendo de una casa"
+        }
+      ]
     }
   ]
 }
