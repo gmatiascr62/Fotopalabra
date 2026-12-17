@@ -144,12 +144,8 @@
       "dificultad": "intermedio",
       "imagenes": [
         {
-          "archivo": "nivel_012_a.png",
-          "descripcion": "Una cama"
-        },
-        {
-          "archivo": "nivel_012_b.png",
-          "descripcion": "Un león"
+          "archivo": "nivel_012.jpg",
+          "descripcion": "Un león durmiendo en una cama"
         }
       ]
     },
@@ -348,6 +344,28 @@
         {
           "archivo": "nivel_026.jpg",
           "descripcion": "Dos veces la sílaba IS, una celeste y una rosa (un par de IS)"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "respuesta": "Catarata",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_027.jpg",
+          "descripcion": "Una rata haciendo una cata de vinos"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "respuesta": "Chocolate",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_028.jpg",
+          "descripcion": "Un cartón que dice \"Late\" chocando un auto contra un árbol"
         }
       ]
     }

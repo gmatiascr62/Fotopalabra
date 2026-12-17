@@ -50,7 +50,7 @@ Desbloquear todos los niveles**. Al apagarlo, el progreso real sigue intacto.
 | nivel_009_a.png / _b.png | Una cara sonriente / Una col (repollo) → CARACOL |
 | nivel_010_a.png / _b.png | Un rollo de tela / Una araña → TELARAÑA |
 | nivel_011_a.png / _b.png | Un pan / El talón de un pie → PANTALÓN |
-| nivel_012_a.png / _b.png | Una cama / Un león → CAMALEÓN |
+| ~~nivel_012.jpg~~ ✔ | Ya cargada: un león durmiendo en una cama → CAMALEÓN (cama + león) |
 | nivel_013_a.png / _b.png | Un arco con flecha / El iris de un ojo → ARCOÍRIS |
 | nivel_014_a.png / _b.png | Un balón / Un cesto de mimbre → BALONCESTO |
 | nivel_015_a.png / _b.png | El mar con olas / Una taza de té → MARTE |
@@ -65,6 +65,8 @@ Desbloquear todos los niveles**. Al apagarlo, el progreso real sigue intacto.
 | ~~nivel_024.jpg~~ ✔ | Ya cargada: una flor y una boca mostrando las encías → FLORENCIA (flor + encía) |
 | ~~nivel_025.jpg~~ ✔ | Ya cargada: las letras G y A enojadas → MÁLAGA (mala + GA) |
 | ~~nivel_026.jpg~~ ✔ | Ya cargada: un par de "IS" → PARÍS (par + IS) |
+| ~~nivel_027.jpg~~ ✔ | Ya cargada: una rata catando vino → CATARATA (cata + rata) |
+| ~~nivel_028.jpg~~ ✔ | Ya cargada: un cartón "Late" que choca → CHOCOLATE (choca + late) |
 
 > **Estilo de las ilustraciones:** seguí la guía oficial [`docs/ESTILO_VISUAL.md`](docs/ESTILO_VISUAL.md),
 > que tiene el prompt maestro, la imagen de referencia para adjuntar en ChatGPT y la plantilla
