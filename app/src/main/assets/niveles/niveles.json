@@ -452,6 +452,21 @@
           "descripcion": "Un bar con el cartel CELONA"
         }
       ]
+    },
+    {
+      "id": 37,
+      "respuesta": "Lisboa",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_037_a.jpg",
+          "descripcion": "Una flor de lis dorada"
+        },
+        {
+          "archivo": "nivel_037_b.jpg",
+          "descripcion": "Una serpiente boa enroscada"
+        }
+      ]
     }
   ]
 }
