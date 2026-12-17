@@ -441,6 +441,17 @@
           "descripcion": "Un monte con nieve y un casete de video VHS"
         }
       ]
+    },
+    {
+      "id": 36,
+      "respuesta": "Barcelona",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_036.jpg",
+          "descripcion": "Un bar con el cartel CELONA"
+        }
+      ]
     }
   ]
 }

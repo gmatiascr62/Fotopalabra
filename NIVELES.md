@@ -74,6 +74,7 @@ Desbloquear todos los niveles**. Al apagarlo, el progreso real sigue intacto.
 | ~~nivel_033.jpg~~ ✔ | Ya cargada: las letras NO rogando de rodillas → NORUEGA (NO + ruega) |
 | ~~nivel_034.jpg~~ ✔ | Ya cargada: el mar sellando un papel → MARSELLA (mar + sella) |
 | ~~nivel_035.jpg~~ ✔ | Ya cargada: un monte y un casete de video → MONTEVIDEO (monte + video) |
+| ~~nivel_036.jpg~~ ✔ | Ya cargada: un bar con el cartel CELONA → BARCELONA (bar + celona) |
 
 > **Estilo de las ilustraciones:** seguí la guía oficial [`docs/ESTILO_VISUAL.md`](docs/ESTILO_VISUAL.md),
 > que tiene el prompt maestro, la imagen de referencia para adjuntar en ChatGPT y la plantilla
