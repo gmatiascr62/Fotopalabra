@@ -66,9 +66,9 @@ Desbloquear todos los niveles**. Al apagarlo, el progreso real sigue intacto.
 | ~~nivel_025.jpg~~ ✔ | Ya cargada: las letras G y A enojadas → MÁLAGA (mala + GA) |
 | ~~nivel_026.jpg~~ ✔ | Ya cargada: un par de "IS" → PARÍS (par + IS) |
 
-> Consejo para ChatGPT: pedí "ilustración plana, colorida, fondo blanco liso, sin texto,
-> estilo juego infantil, formato cuadrado". Mantener el mismo estilo en todas ayuda a que
-> el juego se vea uniforme. Evitá que la imagen contenga la palabra escrita.
+> **Estilo de las ilustraciones:** seguí la guía oficial [`docs/ESTILO_VISUAL.md`](docs/ESTILO_VISUAL.md),
+> que tiene el prompt maestro, la imagen de referencia para adjuntar en ChatGPT y la plantilla
+> para cada nivel. Nunca dibujar ni escribir la respuesta.
 
 ---
 
