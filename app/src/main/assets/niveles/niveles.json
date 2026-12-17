@@ -129,12 +129,8 @@
       "dificultad": "intermedio",
       "imagenes": [
         {
-          "archivo": "nivel_011_a.png",
-          "descripcion": "Un pan"
-        },
-        {
-          "archivo": "nivel_011_b.png",
-          "descripcion": "El talón de un pie"
+          "archivo": "nivel_011.jpg",
+          "descripcion": "Un pan y un pie descalzo visto de costado, mostrando el talón"
         }
       ]
     },

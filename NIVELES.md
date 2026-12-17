@@ -49,7 +49,7 @@ Desbloquear todos los niveles**. Al apagarlo, el progreso real sigue intacto.
 | nivel_008_a.png / _b.png | Un sol / Un dado de seis caras → SOLDADO |
 | nivel_009_a.png / _b.png | Una cara sonriente / Una col (repollo) → CARACOL |
 | nivel_010_a.png / _b.png | Un rollo de tela / Una araña → TELARAÑA |
-| nivel_011_a.png / _b.png | Un pan / El talón de un pie → PANTALÓN |
+| ~~nivel_011.jpg~~ ✔ | Ya cargada: un pan y un pie de costado → PANTALÓN (pan + talón) |
 | ~~nivel_012.jpg~~ ✔ | Ya cargada: un león durmiendo en una cama → CAMALEÓN (cama + león) |
 | nivel_013_a.png / _b.png | Un arco con flecha / El iris de un ojo → ARCOÍRIS |
 | nivel_014_a.png / _b.png | Un balón / Un cesto de mimbre → BALONCESTO |
