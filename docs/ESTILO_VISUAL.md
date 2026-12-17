@@ -25,8 +25,7 @@ En esos casos la regla "sin texto, sin letras" no aplica a las letras de la pist
 - Si expresan algo (enojo, sueño, etc.), agregarles ojos y cara, en estilo tierno.
 - Agregar al prompt: *"Las únicas letras permitidas en la imagen son: [LETRAS]. No escribir ninguna otra letra ni palabra."*
 
-Los niveles 25 (MÁLAGA) y 26 (PARÍS) se hicieron antes de esta guía, con letras 3D tipo plastilina. Se pueden
-dejar así o rehacer en el estilo oficial para que todo el juego se vea uniforme.
+Los niveles 21 a 26 ya están dibujados en este estilo oficial (incluidas las letras de MÁLAGA y PARÍS).
 
 ## Plantilla para niveles
 **Elementos:** [DESCRIBIR LOS OBJETOS QUE FORMAN LA PALABRA]
