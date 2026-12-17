@@ -68,6 +68,7 @@ Desbloquear todos los niveles**. Al apagarlo, el progreso real sigue intacto.
 | ~~nivel_027.jpg~~ ✔ | Ya cargada: una rata catando vino → CATARATA (cata + rata) |
 | ~~nivel_028.jpg~~ ✔ | Ya cargada: un cartón "Late" que choca → CHOCOLATE (choca + late) |
 | ~~nivel_029.jpg~~ ✔ | Ya cargada: una letra O corriendo → CORREO (corre + O) |
+| ~~nivel_030.jpg~~ ✔ | Ya cargada: alguien comiéndose las letras T y A → COMETA (come + TA) |
 
 > **Estilo de las ilustraciones:** seguí la guía oficial [`docs/ESTILO_VISUAL.md`](docs/ESTILO_VISUAL.md),
 > que tiene el prompt maestro, la imagen de referencia para adjuntar en ChatGPT y la plantilla

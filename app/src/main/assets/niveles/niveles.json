@@ -379,6 +379,17 @@
           "descripcion": "Una letra O con zapatillas corriendo apurada"
         }
       ]
+    },
+    {
+      "id": 30,
+      "respuesta": "Cometa",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_030.jpg",
+          "descripcion": "Un hombre comiéndose las letras T y A como galletitas"
+        }
+      ]
     }
   ]
 }
