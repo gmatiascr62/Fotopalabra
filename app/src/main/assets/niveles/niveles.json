@@ -419,6 +419,17 @@
           "descripcion": "Las letras NO rogando de rodillas a un hombre"
         }
       ]
+    },
+    {
+      "id": 34,
+      "respuesta": "Marsella",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_034.jpg",
+          "descripcion": "Una ola del mar sellando un papel con un sello"
+        }
+      ]
     }
   ]
 }
