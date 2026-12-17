@@ -368,6 +368,17 @@
           "descripcion": "Un cartón que dice \"Late\" chocando un auto contra un árbol"
         }
       ]
+    },
+    {
+      "id": 29,
+      "respuesta": "Correo",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_029.jpg",
+          "descripcion": "Una letra O con zapatillas corriendo apurada"
+        }
+      ]
     }
   ]
 }
