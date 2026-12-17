@@ -430,6 +430,17 @@
           "descripcion": "Una ola del mar sellando un papel con un sello"
         }
       ]
+    },
+    {
+      "id": 35,
+      "respuesta": "Montevideo",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_035.jpg",
+          "descripcion": "Un monte con nieve y un casete de video VHS"
+        }
+      ]
     }
   ]
 }
