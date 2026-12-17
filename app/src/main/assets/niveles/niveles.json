@@ -386,6 +386,17 @@
           "descripcion": "Un hombre comiéndose las letras T y A como galletitas"
         }
       ]
+    },
+    {
+      "id": 31,
+      "respuesta": "Grano",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_031.jpg",
+          "descripcion": "Una letra O gigante al lado de una o chiquita"
+        }
+      ]
     }
   ]
 }
