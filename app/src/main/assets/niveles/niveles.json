@@ -551,6 +551,17 @@
           "descripcion": "Un hombre prende la llave y anda la luz"
         }
       ]
+    },
+    {
+      "id": 46,
+      "respuesta": "Alicaído",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_046.jpg",
+          "descripcion": "Un árabe llamado Alí que se cayó al piso"
+        }
+      ]
     }
   ]
 }
