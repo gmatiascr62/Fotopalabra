@@ -515,6 +515,17 @@
           "descripcion": "Una pasa de uva y un reloj despertador que marca el tiempo"
         }
       ]
+    },
+    {
+      "id": 42,
+      "respuesta": "Tarde",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_042.jpg",
+          "descripcion": "Una letra T asustada que arde en llamas"
+        }
+      ]
     }
   ]
 }

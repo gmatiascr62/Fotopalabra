@@ -82,6 +82,7 @@ Desbloquear todos los niveles**. Al apagarlo, el progreso real sigue intacto.
 | ~~nivel_039.jpg~~ ✔ | Ya cargada: ¡guarda, la jarra! → GUADALAJARA (guarda la jarra) |
 | ~~nivel_040.jpg~~ ✔ | Ya cargada: una botella de la marca Dina → DINAMARCA (Dina + marca) |
 | ~~nivel_041.jpg~~ ✔ | Ya cargada: una pasa y un reloj → PASATIEMPO (pasa + tiempo) |
+| ~~nivel_042.jpg~~ ✔ | Ya cargada: una T que arde → TARDE (T + arde) |
 
 > **Estilo de las ilustraciones:** seguí la guía oficial [`docs/ESTILO_VISUAL.md`](docs/ESTILO_VISUAL.md),
 > que tiene el prompt maestro, la imagen de referencia para adjuntar en ChatGPT y la plantilla
