@@ -79,6 +79,7 @@ Desbloquear todos los niveles**. Al apagarlo, el progreso real sigue intacto.
 | ~~nivel_037_b.jpg~~ ✔ | Ya cargada: una boa → LISBOA (lis + boa) |
 | ~~nivel_038_a.jpg~~ ✔ | Ya cargada: un sombrero de gala → GALÁPAGOS (gala + pagos) |
 | ~~nivel_038_b.jpg~~ ✔ | Ya cargada: un hombre pagando → GALÁPAGOS (gala + pagos) |
+| ~~nivel_039.jpg~~ ✔ | Ya cargada: ¡guarda, la jarra! → GUADALAJARA (guarda la jarra) |
 
 > **Estilo de las ilustraciones:** seguí la guía oficial [`docs/ESTILO_VISUAL.md`](docs/ESTILO_VISUAL.md),
 > que tiene el prompt maestro, la imagen de referencia para adjuntar en ChatGPT y la plantilla
