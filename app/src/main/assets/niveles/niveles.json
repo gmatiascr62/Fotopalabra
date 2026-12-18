@@ -493,6 +493,28 @@
           "descripcion": "Un hombre asustado gritando ¡guarda! a una jarra que se cae de la mesa"
         }
       ]
+    },
+    {
+      "id": 40,
+      "respuesta": "Dinamarca",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_040.jpg",
+          "descripcion": "Una botella de gaseosa de la marca Dina"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "respuesta": "Pasatiempo",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_041.jpg",
+          "descripcion": "Una pasa de uva y un reloj despertador que marca el tiempo"
+        }
+      ]
     }
   ]
 }
