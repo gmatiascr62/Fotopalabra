@@ -85,6 +85,7 @@ Desbloquear todos los niveles**. Al apagarlo, el progreso real sigue intacto.
 | ~~nivel_042.jpg~~ ✔ | Ya cargada: una T que arde → TARDE (T + arde) |
 | ~~nivel_043.jpg~~ ✔ | Ya cargada: una monja presa → SORPRESA (sor + presa) |
 | ~~nivel_044.jpg~~ ✔ | Ya cargada: un mapa y el Che → MAPACHE (mapa + Che) |
+| ~~nivel_045.jpg~~ ✔ | Ya cargada: un hombre prende la luz → ANDALUZ (anda la luz) |
 
 > **Estilo de las ilustraciones:** seguí la guía oficial [`docs/ESTILO_VISUAL.md`](docs/ESTILO_VISUAL.md),
 > que tiene el prompt maestro, la imagen de referencia para adjuntar en ChatGPT y la plantilla
