@@ -35,30 +35,16 @@ las imágenes que faltan con su descripción (útil como lista de tareas para Ch
 Para ver un nivel nuevo sin resolver los anteriores, activá **Configuración → Modo prueba →
 Desbloquear todos los niveles**. Al apagarlo, el progreso real sigue intacto.
 
-### Imágenes que faltan para los 20 niveles de prueba
+### Imágenes de los niveles cargados
+
+El número que ves en el juego es la posición del nivel (1, 2, 3…); el archivo lleva el `id` del nivel, que puede ser distinto.
 
 | Archivo | Qué dibujar |
 |---|---|
-| nivel_001.png | Un sol amarillo y brillante con rayos |
-| nivel_002.png | Un gato sentado |
-| nivel_003.png | Una casa con techo rojo, puerta y ventanas |
-| nivel_004.png | Una luna en cuarto creciente en el cielo nocturno |
-| nivel_005.png | Un árbol grande con tronco marrón y copa verde |
-| nivel_006.png | Una pelota de colores |
-| nivel_007.png | Una manzana roja con una hoja |
-| nivel_008_a.png / _b.png | Un sol / Un dado de seis caras → SOLDADO |
-| nivel_009_a.png / _b.png | Una cara sonriente / Una col (repollo) → CARACOL |
-| nivel_010_a.png / _b.png | Un rollo de tela / Una araña → TELARAÑA |
 | ~~nivel_011.jpg~~ ✔ | Ya cargada: un pan y un pie de costado → PANTALÓN (pan + talón) |
 | ~~nivel_012.jpg~~ ✔ | Ya cargada: un león durmiendo en una cama → CAMALEÓN (cama + león) |
-| nivel_013_a.png / _b.png | Un arco con flecha / El iris de un ojo → ARCOÍRIS |
-| nivel_014_a.png / _b.png | Un balón / Un cesto de mimbre → BALONCESTO |
-| nivel_015_a.png / _b.png | El mar con olas / Una taza de té → MARTE |
 | ~~nivel_016.jpg~~ ✔ | Ya cargada: π + una rata → PIRATA (pi + rata) |
 | ~~nivel_017.jpg~~ ✔ | Ya cargada: una nota musical + un mate → REMATE (re + mate) |
-| nivel_018_a/_b/_c.png | Bufanda / Copo de nieve / Muñeco de nieve → INVIERNO |
-| nivel_019_a/_b/_c.png | Pizarrón con tiza / Mochila / Lápiz y cuaderno → ESCUELA |
-| nivel_020_a/_b/_c.png | Casco rojo / Manguera / Camión rojo con escalera → BOMBERO |
 | ~~nivel_021.jpg~~ ✔ | Ya cargada: una gran hada sobre un pueblo → GRANADA (gran + hada) |
 | ~~nivel_022.jpg~~ ✔ | Ya cargada: un limón con antiparras nadando → LIMONADA (limón + nada) |
 | ~~nivel_023.jpg~~ ✔ | Ya cargada: una chica tomando una taza de té → TOMATE (toma + té) |
