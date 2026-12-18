@@ -73,6 +73,7 @@ El número que ves en el juego es la posición del nivel (1, 2, 3…); el archiv
 | ~~nivel_044.jpg~~ ✔ | Ya cargada: un mapa y el Che → MAPACHE (mapa + Che) |
 | ~~nivel_045.jpg~~ ✔ | Ya cargada: un hombre prende la luz → ANDALUZ (anda la luz) |
 | ~~nivel_046.jpg~~ ✔ | Ya cargada: Alí que se cayó → ALICAÍDO (Alí + caído) |
+| ~~nivel_047.jpg~~ ✔ | Ya cargada: π, un perro y una T → PICANTE (pi + can + te) |
 
 > **Estilo de las ilustraciones:** seguí la guía oficial [`docs/ESTILO_VISUAL.md`](docs/ESTILO_VISUAL.md),
 > que tiene el prompt maestro, la imagen de referencia para adjuntar en ChatGPT y la plantilla
