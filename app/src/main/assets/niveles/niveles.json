@@ -349,6 +349,39 @@
           "descripcion": "El símbolo pi (π), un perro (can) y la letra T"
         }
       ]
+    },
+    {
+      "id": 48,
+      "respuesta": "Asalto",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_048.jpg",
+          "descripcion": "Un as de espadas alto al lado de uno más bajo"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "respuesta": "Tornado",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_049.jpg",
+          "descripcion": "El martillo de Thor y un hombre que nada"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "respuesta": "Ave",
+      "dificultad": "intermedio",
+      "imagenes": [
+        {
+          "archivo": "nivel_050.jpg",
+          "descripcion": "Una letra A que ve por un telescopio"
+        }
+      ]
     }
   ]
 }
