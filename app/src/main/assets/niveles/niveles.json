@@ -482,6 +482,17 @@
           "descripcion": "Un hombre haciendo pagos con billetes"
         }
       ]
+    },
+    {
+      "id": 39,
+      "respuesta": "Guadalajara",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_039.jpg",
+          "descripcion": "Un hombre asustado gritando ¡guarda! a una jarra que se cae de la mesa"
+        }
+      ]
     }
   ]
 }
