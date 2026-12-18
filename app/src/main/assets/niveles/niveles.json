@@ -338,6 +338,17 @@
           "descripcion": "Un árabe llamado Alí que se cayó al piso"
         }
       ]
+    },
+    {
+      "id": 47,
+      "respuesta": "Picante",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_047.jpg",
+          "descripcion": "El símbolo pi (π), un perro (can) y la letra T"
+        }
+      ]
     }
   ]
 }
