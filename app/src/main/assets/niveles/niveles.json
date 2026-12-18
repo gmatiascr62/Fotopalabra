@@ -526,6 +526,17 @@
           "descripcion": "Una letra T asustada que arde en llamas"
         }
       ]
+    },
+    {
+      "id": 43,
+      "respuesta": "Sorpresa",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_043.jpg",
+          "descripcion": "Una monja (sor) presa detrás de las rejas"
+        }
+      ]
     }
   ]
 }
