@@ -467,6 +467,21 @@
           "descripcion": "Una serpiente boa enroscada"
         }
       ]
+    },
+    {
+      "id": 38,
+      "respuesta": "Galápagos",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_038_a.jpg",
+          "descripcion": "Una galera, el sombrero de gala"
+        },
+        {
+          "archivo": "nivel_038_b.jpg",
+          "descripcion": "Un hombre haciendo pagos con billetes"
+        }
+      ]
     }
   ]
 }
