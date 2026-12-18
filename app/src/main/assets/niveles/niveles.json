@@ -540,6 +540,17 @@
           "descripcion": "Un mapa del mundo y el Che"
         }
       ]
+    },
+    {
+      "id": 45,
+      "respuesta": "Andaluz",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_045.jpg",
+          "descripcion": "Un hombre prende la llave y anda la luz"
+        }
+      ]
     }
   ]
 }
