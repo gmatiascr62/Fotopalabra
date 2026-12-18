@@ -196,12 +196,8 @@
       "dificultad": "dificil",
       "imagenes": [
         {
-          "archivo": "nivel_016_a.png",
-          "descripcion": "El símbolo matemático pi (π)"
-        },
-        {
-          "archivo": "nivel_016_b.png",
-          "descripcion": "Una rata"
+          "archivo": "nivel_016.jpg",
+          "descripcion": "El símbolo pi (π) y una rata"
         }
       ]
     },
@@ -211,12 +207,8 @@
       "dificultad": "dificil",
       "imagenes": [
         {
-          "archivo": "nivel_017_a.png",
-          "descripcion": "Una nota musical con la sílaba RE en un pentagrama"
-        },
-        {
-          "archivo": "nivel_017_b.png",
-          "descripcion": "Un mate con bombilla"
+          "archivo": "nivel_017.jpg",
+          "descripcion": "Una nota musical (RE) y un mate con bombilla"
         }
       ]
     },
@@ -535,6 +527,17 @@
         {
           "archivo": "nivel_043.jpg",
           "descripcion": "Una monja (sor) presa detrás de las rejas"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "respuesta": "Mapache",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_044.jpg",
+          "descripcion": "Un mapa del mundo y el Che"
         }
       ]
     }

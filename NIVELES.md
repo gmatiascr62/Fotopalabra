@@ -54,8 +54,8 @@ Desbloquear todos los niveles**. Al apagarlo, el progreso real sigue intacto.
 | nivel_013_a.png / _b.png | Un arco con flecha / El iris de un ojo → ARCOÍRIS |
 | nivel_014_a.png / _b.png | Un balón / Un cesto de mimbre → BALONCESTO |
 | nivel_015_a.png / _b.png | El mar con olas / Una taza de té → MARTE |
-| nivel_016_a.png / _b.png | El símbolo pi (π) / Una rata → PIRATA |
-| nivel_017_a.png / _b.png | Nota musical "RE" en un pentagrama / Un mate con bombilla → REMATE |
+| ~~nivel_016.jpg~~ ✔ | Ya cargada: π + una rata → PIRATA (pi + rata) |
+| ~~nivel_017.jpg~~ ✔ | Ya cargada: una nota musical + un mate → REMATE (re + mate) |
 | nivel_018_a/_b/_c.png | Bufanda / Copo de nieve / Muñeco de nieve → INVIERNO |
 | nivel_019_a/_b/_c.png | Pizarrón con tiza / Mochila / Lápiz y cuaderno → ESCUELA |
 | nivel_020_a/_b/_c.png | Casco rojo / Manguera / Camión rojo con escalera → BOMBERO |
@@ -84,6 +84,7 @@ Desbloquear todos los niveles**. Al apagarlo, el progreso real sigue intacto.
 | ~~nivel_041.jpg~~ ✔ | Ya cargada: una pasa y un reloj → PASATIEMPO (pasa + tiempo) |
 | ~~nivel_042.jpg~~ ✔ | Ya cargada: una T que arde → TARDE (T + arde) |
 | ~~nivel_043.jpg~~ ✔ | Ya cargada: una monja presa → SORPRESA (sor + presa) |
+| ~~nivel_044.jpg~~ ✔ | Ya cargada: un mapa y el Che → MAPACHE (mapa + Che) |
 
 > **Estilo de las ilustraciones:** seguí la guía oficial [`docs/ESTILO_VISUAL.md`](docs/ESTILO_VISUAL.md),
 > que tiene el prompt maestro, la imagen de referencia para adjuntar en ChatGPT y la plantilla
