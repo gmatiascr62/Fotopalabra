@@ -87,6 +87,7 @@ El número que ves en el juego es la posición del nivel (1, 2, 3…); el archiv
 | ~~nivel_058.jpg~~ ✔ | Ya cargada: el mar y varias tazas de té → MARTES (mar + tés) |
 | ~~nivel_059.jpg~~ ✔ | Ya cargada: un robot señalando a una chica → BOTELLA (bot + ella) |
 | ~~nivel_060.jpg~~ ✔ | Ya cargada: un día del calendario con aureola → SANDÍA (san + día) |
+| ~~nivel_061.jpg~~ ✔ | Ya cargada: las notas DO y MI + una señal de prohibido → DOMINÓ (do + mi + no). Pendiente: versión con "DO" y "MI" escritos en las notas |
 
 > **Estilo de las ilustraciones:** seguí la guía oficial [`docs/ESTILO_VISUAL.md`](docs/ESTILO_VISUAL.md),
 > que tiene el prompt maestro, la imagen de referencia para adjuntar en ChatGPT y la plantilla
