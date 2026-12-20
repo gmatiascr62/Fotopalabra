@@ -448,6 +448,17 @@
           "descripcion": "Una dama con cara de asco"
         }
       ]
+    },
+    {
+      "id": 57,
+      "respuesta": "Casamiento",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_057.jpg",
+          "descripcion": "Una casa y Pinocho mintiendo con la nariz larga"
+        }
+      ]
     }
   ]
 }

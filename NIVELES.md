@@ -83,6 +83,7 @@ El número que ves en el juego es la posición del nivel (1, 2, 3…); el archiv
 | ~~nivel_054.jpg~~ ✔ | Ya cargada: un argentino llamando a una italiana → VENTANA (¡ven, tana!) |
 | ~~nivel_055.jpg~~ ✔ | Ya cargada: un hombre comiendo un día del calendario → COMEDIA (come + día) |
 | ~~nivel_056.jpg~~ ✔ | Ya cargada: una dama con cara de asco → DAMASCO (dama + asco) |
+| ~~nivel_057.jpg~~ ✔ | Ya cargada: una casa y Pinocho mintiendo → CASAMIENTO (casa + miento) |
 
 > **Estilo de las ilustraciones:** seguí la guía oficial [`docs/ESTILO_VISUAL.md`](docs/ESTILO_VISUAL.md),
 > que tiene el prompt maestro, la imagen de referencia para adjuntar en ChatGPT y la plantilla
