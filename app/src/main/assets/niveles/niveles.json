@@ -426,6 +426,28 @@
           "descripcion": "Un argentino llamando con la mano a una italiana: ¡ven, tana!"
         }
       ]
+    },
+    {
+      "id": 55,
+      "respuesta": "Comedia",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_055.jpg",
+          "descripcion": "Un hombre que come un día del calendario"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "respuesta": "Damasco",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_056.jpg",
+          "descripcion": "Una dama con cara de asco"
+        }
+      ]
     }
   ]
 }
