@@ -470,6 +470,28 @@
           "descripcion": "El mar y varias tazas de té"
         }
       ]
+    },
+    {
+      "id": 59,
+      "respuesta": "Botella",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_059.jpg",
+          "descripcion": "Un robot (bot) señalando a una chica (ella)"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "respuesta": "Sandía",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_060.jpg",
+          "descripcion": "Un día del calendario con aureola de santo"
+        }
+      ]
     }
   ]
 }
