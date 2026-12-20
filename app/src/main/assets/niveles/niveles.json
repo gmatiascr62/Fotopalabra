@@ -404,6 +404,17 @@
           "descripcion": "Un auto (car) y un globo pinchado con un clavo"
         }
       ]
+    },
+    {
+      "id": 53,
+      "respuesta": "Esposa",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_053.jpg",
+          "descripcion": "Las letras E y S posando para una foto"
+        }
+      ]
     }
   ]
 }
