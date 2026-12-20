@@ -78,6 +78,7 @@ El número que ves en el juego es la posición del nivel (1, 2, 3…); el archiv
 | ~~nivel_049.jpg~~ ✔ | Ya cargada: el martillo de Thor y uno que nada → TORNADO (Thor + nado) |
 | ~~nivel_050.jpg~~ ✔ | Ya cargada: una A mirando por un telescopio → AVE (A + ve) |
 | ~~nivel_051.jpg~~ ✔ | Ya cargada: un hombre escalando el hielo → ESCALOFRÍO (escala + frío) |
+| ~~nivel_052.jpg~~ ✔ | Ya cargada: un auto y un globo pinchado → CARPINCHO (car + pinchó) |
 
 > **Estilo de las ilustraciones:** seguí la guía oficial [`docs/ESTILO_VISUAL.md`](docs/ESTILO_VISUAL.md),
 > que tiene el prompt maestro, la imagen de referencia para adjuntar en ChatGPT y la plantilla
