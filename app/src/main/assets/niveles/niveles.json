@@ -415,6 +415,17 @@
           "descripcion": "Las letras E y S posando para una foto"
         }
       ]
+    },
+    {
+      "id": 54,
+      "respuesta": "Ventana",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_054.jpg",
+          "descripcion": "Un argentino llamando con la mano a una italiana: ¡ven, tana!"
+        }
+      ]
     }
   ]
 }
