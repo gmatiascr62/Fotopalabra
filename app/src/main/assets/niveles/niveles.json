@@ -459,6 +459,17 @@
           "descripcion": "Una casa y un muñeco de madera con nariz larga que miente"
         }
       ]
+    },
+    {
+      "id": 58,
+      "respuesta": "Martes",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_058.jpg",
+          "descripcion": "El mar y varias tazas de té"
+        }
+      ]
     }
   ]
 }

@@ -5,7 +5,7 @@ palabra que representan una o varias imágenes (por ejemplo: **sol + dado = SOLD
 
 - Kotlin + Jetpack Compose, Android 7.0 (API 24) o superior.
 - Sin internet, sin registro, sin APIs pagas. Sin permisos especiales.
-- 41 niveles, todos con su ilustración definitiva.
+- 42 niveles, todos con su ilustración definitiva.
 - **Para agregar imágenes o niveles, ver [NIVELES.md](NIVELES.md).**
 
 ## Cómo se juega
