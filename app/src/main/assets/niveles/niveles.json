@@ -393,6 +393,17 @@
           "descripcion": "Un hombre que escala una pared de hielo frío"
         }
       ]
+    },
+    {
+      "id": 52,
+      "respuesta": "Carpincho",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_052.jpg",
+          "descripcion": "Un auto (car) y un globo pinchado con un clavo"
+        }
+      ]
     }
   ]
 }
