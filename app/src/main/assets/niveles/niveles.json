@@ -492,6 +492,17 @@
           "descripcion": "Un día del calendario con aureola de santo"
         }
       ]
+    },
+    {
+      "id": 61,
+      "respuesta": "Dominó",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_061.jpg",
+          "descripcion": "Dos notas musicales (DO y MI) y una señal de prohibido (NO)"
+        }
+      ]
     }
   ]
 }
