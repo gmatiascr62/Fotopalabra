@@ -382,6 +382,17 @@
           "descripcion": "Una letra A que ve por un telescopio"
         }
       ]
+    },
+    {
+      "id": 51,
+      "respuesta": "Escalofrío",
+      "dificultad": "dificil",
+      "imagenes": [
+        {
+          "archivo": "nivel_051.jpg",
+          "descripcion": "Un hombre que escala una pared de hielo frío"
+        }
+      ]
     }
   ]
 }
